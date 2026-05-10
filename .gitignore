@@ -1,0 +1,4 @@
+config.txt
+*.scpt
+.DS_Store
+*.log

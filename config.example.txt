@@ -1,0 +1,7 @@
+# Copy this file to config.txt and edit the values for your local setup.
+# config.txt is ignored by git so your personal list/calendar names stay private.
+
+calendarName=Target Calendar
+reminderListName=Target Reminder List
+pollSeconds=5
+durationMinutes=30
