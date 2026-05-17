@@ -8,8 +8,7 @@
 
   <key>ProgramArguments</key>
   <array>
-    <string>/usr/bin/osascript</string>
-    <string>/ABSOLUTE/PATH/TO/reminder-calendar-sync.applescript</string>
+    <string>/ABSOLUTE/PATH/TO/ReminderCalendarSync.app/Contents/MacOS/reminder-calendar-sync</string>
   </array>
 
   <key>RunAtLoad</key>
