@@ -1,4 +1,7 @@
 config.txt
+reminder-calendar-sync
+build/
+.build/
 *.scpt
 .DS_Store
 *.log

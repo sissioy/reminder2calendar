@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+  "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleIdentifier</key>
+  <string>com.local.reminder-calendar-sync</string>
+
+  <key>CFBundleExecutable</key>
+  <string>reminder-calendar-sync</string>
+
+  <key>CFBundleName</key>
+  <string>Reminder Calendar Sync</string>
+
+  <key>CFBundlePackageType</key>
+  <string>APPL</string>
+
+  <key>LSUIElement</key>
+  <true/>
+
+  <key>CFBundleShortVersionString</key>
+  <string>1.0</string>
+
+  <key>CFBundleVersion</key>
+  <string>1</string>
+
+  <key>NSCalendarsFullAccessUsageDescription</key>
+  <string>Create Calendar events from completed Reminders.</string>
+
+  <key>NSCalendarsUsageDescription</key>
+  <string>Create Calendar events from completed Reminders.</string>
+
+  <key>NSRemindersFullAccessUsageDescription</key>
+  <string>Detect completed Reminders in the configured list.</string>
+
+  <key>NSRemindersUsageDescription</key>
+  <string>Detect completed Reminders in the configured list.</string>
+</dict>
+</plist>

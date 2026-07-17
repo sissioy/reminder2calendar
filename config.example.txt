@@ -3,5 +3,4 @@
 
 calendarName=Target Calendar
 reminderListName=Target Reminder List
-pollSeconds=5
 durationMinutes=30
